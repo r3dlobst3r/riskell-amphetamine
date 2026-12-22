@@ -8,5 +8,6 @@
   "summary": "Amphetamine keep-awake status on the bar; click to start or end a session.",
   "files": [
     "pill.json"
-  ]
+  ],
+  "preview": "preview.png"
 }
