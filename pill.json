@@ -1,0 +1,7 @@
+{
+  "id": "amphetamine",
+  "name": "Amphetamine",
+  "run": "if [ \"$(osascript -e 'tell application \"Amphetamine\" to session is active' 2>/dev/null)\" = true ]; then echo '{\"text\":\"awake\",\"icon\":\"cup.and.saucer.fill\",\"tone\":\"accent\",\"lines\":[\"Amphetamine session active\",\"Click to end\"]}'; else echo '{\"text\":\"off\",\"icon\":\"cup.and.saucer\",\"tone\":\"dim\",\"lines\":[\"No session\",\"Click to start\"]}'; fi",
+  "every": 5,
+  "click": "if [ \"$(osascript -e 'tell application \"Amphetamine\" to session is active')\" = true ]; then osascript -e 'tell application \"Amphetamine\" to end session'; else osascript -e 'tell application \"Amphetamine\" to start new session'; fi"
+}

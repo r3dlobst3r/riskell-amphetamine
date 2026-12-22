@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rish139/riskell/main/schemas/riskell-extension.schema.json",
+  "id": "amphetamine",
+  "kind": "pill",
+  "name": "Amphetamine",
+  "version": "0.1.0",
+  "license": "MIT",
+  "summary": "Amphetamine keep-awake status on the bar; click to start or end a session.",
+  "files": [
+    "pill.json"
+  ]
+}
